@@ -1,6 +1,6 @@
 # NANGA Ditorga
 
-## Full-Stack Developer | Backend Specialist | Climate Tech Advocate | Building Sustainable Digital Infrastructure
+##  Software Developer | Exploring Machine Learning & RAG Systems | AI Product Development | Green Software | Former GX Africa Ambassador | Building BizSenseAI
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-NANGA_Ditorga-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ditorga-nanga-7817a331a/)  
 [![Email](https://img.shields.io/badge/Email-contact.fulbert@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.fulbert@gmail.com)  
